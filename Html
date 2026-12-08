@@ -12,6 +12,88 @@
     <script src="theme.js"></script>
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* Light Green Background */
+
+        :root {
+            --canvas: #F5FBF5;
+            --panel: #E8F5E9;
+            --accent: #006B32;
+        }
+
+        /* Automatic Dark Mode */
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --canvas: #0D0D0D;
+                --panel: #031A0D;
+                --accent: #55DC72;
+            }
+        }
+
+        /* Larger Introduction */
+
+        .hero {
+            min-height: 85vh;
+            max-width: 1400px;
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+
+        .hero h1 {
+            max-width: 1200px;
+            font-size: clamp(48px, 7.5vw, 115px);
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 35px;
+        }
+
+        .hero .eyebrow {
+            font-size: 14px;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .hero .font-semibold {
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        .hero-links {
+            margin-top: 30px;
+        }
+
+        /* Featured Projects Background */
+
+        .panel {
+            background-color: var(--panel);
+        }
+
+        /* Mobile Layout */
+
+        @media (max-width: 768px) {
+
+            .hero {
+                min-height: 70vh;
+                padding: 50px 22px;
+            }
+
+            .hero h1 {
+                font-size: clamp(38px, 8vw, 60px);
+                letter-spacing: -1px;
+                line-height: 1.15;
+            }
+
+            .hero .font-semibold {
+                font-size: 16px;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 <body class="bg-canvas text-ink font-sans">
@@ -22,10 +104,15 @@
 
     <header>
         <nav aria-label="Main navigation">
+
             <a href="index.html" aria-current="page">Home</a>
+
             <a href="work.html">Work</a>
+
             <a href="about.html">About</a>
+
             <a href="mailto:janiceding0@outlook.com">Email</a>
+
         </nav>
     </header>
 
