@@ -219,7 +219,7 @@ main {
 
 .hero-name {
     display: block;
-    font-size: 0.8em;
+    font-size: 0.75em;
     line-height: 1.1;
     margin-bottom: 15px;
 }
@@ -233,7 +233,6 @@ main {
     line-height: 1.2;
     letter-spacing: -1px;
 }
-
 
 .hero .eyebrow {
     font-size: 14px;
@@ -485,6 +484,16 @@ main {
     margin: 120px 0;
 }
 
+
+/* My Story Heading */
+
+.story h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
 .profile-photo {
     aspect-ratio: 3 / 4;
     object-fit: cover;
@@ -646,6 +655,10 @@ footer {
 
     .story {
         margin: 65px 0;
+    }
+
+    .story h2 {
+        font-size: 32px;
     }
 
     footer {
