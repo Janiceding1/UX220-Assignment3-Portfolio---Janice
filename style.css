@@ -269,8 +269,10 @@ main {
     padding: 9px 24px;
     font-size: 14px;
     font-weight: 700;
-    transition: background 0.2s ease,
-                color 0.2s ease;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
 }
 
 .button:hover {
@@ -469,18 +471,24 @@ main {
     padding: 30px 0;
 }
 
+.about-intro .eyebrow {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
 
-/* Larger About Me Title */
+
+/* Large About Me Title */
 
 .about-intro h1 {
     width: 100%;
-    max-width: 100% !important;
-    margin: auto;
+    max-width: 100%;
+    margin: 0 auto 40px;
 
     font-family: 'Playfair Display', Georgia, serif;
     font-size: clamp(55px, 8vw, 115px) !important;
-    font-weight: 400;
-    line-height: 1.15;
+    font-weight: 400 !important;
+    line-height: 1.15 !important;
     letter-spacing: -2px;
 
     text-align: center;
@@ -488,11 +496,30 @@ main {
 }
 
 
-/* Keep All Introduction Words the Same Size */
+/* Preserve Mixed Typography */
 
 .about-intro h1 strong,
 .about-intro h1 span {
     font-size: inherit !important;
+}
+
+.about-intro h1 strong {
+    font-weight: 800;
+}
+
+.about-intro h1 .researcher {
+    font-family: 'Oswald', Arial, sans-serif;
+    font-weight: 600;
+}
+
+.about-intro h1 .designer {
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+}
+
+.about-intro h1 .pixel {
+    font-family: 'Pixelify Sans', monospace;
+    font-weight: 700;
 }
 
 
@@ -510,21 +537,23 @@ main {
 /* My Skills and My Experiences Titles */
 
 .about-grid h2 {
-    font-size: clamp(32px, 4vw, 48px);
-    font-weight: 800;
+    font-family: 'Manrope', Arial, sans-serif;
+    font-size: 42px !important;
+    font-weight: 800 !important;
     line-height: 1.2;
-    margin-bottom: 25px;
+    margin-bottom: 25px !important;
 }
 
 
 /* Work Experience and Education Titles */
 
 .about-grid h3 {
-    font-size: clamp(24px, 3vw, 32px);
-    font-weight: 700;
+    font-family: 'Manrope', Arial, sans-serif;
+    font-size: 30px !important;
+    font-weight: 700 !important;
     line-height: 1.3;
-    margin-top: 25px;
-    margin-bottom: 20px;
+    margin-top: 25px !important;
+    margin-bottom: 20px !important;
 }
 
 
@@ -565,6 +594,8 @@ main {
 }
 
 .experience h4 {
+    font-size: 16px;
+    font-weight: 800;
     margin-bottom: 5px;
 }
 
@@ -590,10 +621,10 @@ main {
 /* My Story Heading */
 
 .story h2 {
-    font-size: clamp(32px, 4vw, 48px);
-    font-weight: 800;
+    font-size: 42px !important;
+    font-weight: 800 !important;
     line-height: 1.2;
-    margin-bottom: 25px;
+    margin-bottom: 25px !important;
 }
 
 
@@ -618,6 +649,7 @@ main {
 
 .interest-title {
     font-size: clamp(40px, 6vw, 75px);
+    font-weight: 800;
     letter-spacing: -3px;
     line-height: 1;
 }
@@ -803,12 +835,12 @@ footer {
     }
 
 
-    /* Larger Mobile About Me Introduction */
+    /* Large Mobile About Me Introduction */
 
     .about-intro h1 {
         font-size: clamp(38px, 8vw, 60px) !important;
-        max-width: 100% !important;
-        line-height: 1.2;
+        max-width: 100%;
+        line-height: 1.2 !important;
         letter-spacing: -1px;
     }
 
@@ -816,13 +848,15 @@ footer {
     /* Mobile About Page Titles */
 
     .about-grid h2 {
-        font-size: 32px;
+        font-size: 32px !important;
+        font-weight: 800 !important;
         line-height: 1.2;
         margin-bottom: 20px;
     }
 
     .about-grid h3 {
-        font-size: 26px;
+        font-size: 26px !important;
+        font-weight: 700 !important;
         line-height: 1.3;
         margin-top: 25px;
         margin-bottom: 18px;
@@ -844,7 +878,8 @@ footer {
     }
 
     .story h2 {
-        font-size: 32px;
+        font-size: 32px !important;
+        font-weight: 800 !important;
     }
 
 
