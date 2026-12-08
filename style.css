@@ -281,9 +281,26 @@ main {
     background: var(--panel);
 }
 
+
+/* Education Heading - Same Font as Hi, I'm */
+
+.panel h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(26px, 3.5vw, 42px);
+    font-weight: 400;
+    line-height: 1.3;
+    text-transform: none;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+/* Home Page Project Layout */
+
 .projects {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
     gap: 35px;
     margin-top: 90px;
     margin-bottom: 90px;
@@ -291,11 +308,19 @@ main {
 
 .project {
     display: block;
+    min-width: 0;
 }
 
+
+/* Equal Home Page Photo Sizes */
+
 .project img {
-    aspect-ratio: 0.86;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
+    object-position: center;
     background: var(--panel);
     transition: transform 0.3s ease;
 }
@@ -346,10 +371,21 @@ main {
     margin-bottom: 30px;
 }
 
-.case-cover {
+
+/* Equal Work Page Photo Sizes */
+
+.case .case-cover,
+.case .blue-cover {
+    display: block;
     width: 100%;
+    max-width: 850px;
+    height: auto;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
+    object-position: center;
+    margin: 35px auto;
 }
+
 
 .case section h3 {
     margin-bottom: 40px;
@@ -404,11 +440,6 @@ main {
 .second-project {
     border-top: 1px solid var(--border);
     padding-top: 70px;
-}
-
-.blue-cover {
-    max-width: 650px;
-    margin: 35px auto;
 }
 
 
@@ -639,6 +670,40 @@ footer {
         margin-top: 45px;
         margin-bottom: 45px;
     }
+
+
+    /* Mobile Education Heading */
+
+    .panel h2 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+
+    /* Mobile Home Page Photos */
+
+    .project img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        object-position: center;
+    }
+
+
+    /* Mobile Work Page Photos */
+
+    .case .case-cover,
+    .case .blue-cover {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        object-position: center;
+        margin: 25px auto;
+    }
+
 
     .meta {
         grid-template-columns: 1fr 1fr;
