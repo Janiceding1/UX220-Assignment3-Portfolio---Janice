@@ -1,4 +1,3 @@
-
 tailwind.config = {
 
     darkMode: 'media',
