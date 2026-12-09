@@ -6,7 +6,7 @@
 /* Light Mode Theme */
 
 :root {
-    color-scheme: light dark;
+    color-scheme: light;
 
     --canvas: #F5FBF5;
     --ink: #171717;
@@ -23,6 +23,8 @@
 @media (prefers-color-scheme: dark) {
 
     :root {
+        color-scheme: dark;
+
         --canvas: #0D0D0D;
         --ink: #F5F5F5;
         --accent: #55DC72;
@@ -32,6 +34,36 @@
         --card: #171717;
     }
 
+}
+
+
+/* Manual Light Mode */
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --canvas: #F5FBF5;
+    --ink: #171717;
+    --accent: #006B32;
+    --panel: #E8F5E9;
+    --muted: #505050;
+    --border: #B8CDBB;
+    --card: #FFFFFF;
+}
+
+
+/* Manual Dark Mode */
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --canvas: #0D0D0D;
+    --ink: #F5F5F5;
+    --accent: #55DC72;
+    --panel: #031A0D;
+    --muted: #C4C4C4;
+    --border: #405A45;
+    --card: #171717;
 }
 
 
@@ -147,6 +179,86 @@ nav a {
 nav a[aria-current="page"] {
     color: var(--accent);
     font-weight: 800;
+}
+
+
+/* ========================================
+   LIGHT AND DARK MODE SWITCH
+======================================== */
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    gap: 7px;
+
+    margin-top: 15px;
+    padding: 5px;
+    min-height: 32px;
+
+    background: transparent;
+    border: none;
+    color: var(--ink);
+
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+/* Switch Background */
+
+.switch-track {
+    position: relative;
+    display: inline-block;
+
+    width: 36px;
+    height: 20px;
+
+    border-radius: 20px;
+    background: #767676;
+
+    transition: background 0.2s ease;
+}
+
+
+/* Switch Circle */
+
+.switch-thumb {
+    position: absolute;
+
+    top: 3px;
+    left: 3px;
+
+    width: 14px;
+    height: 14px;
+
+    border-radius: 50%;
+    background: #FFFFFF;
+
+    transition: transform 0.2s ease;
+}
+
+
+/* Dark Mode Switch Colour */
+
+.theme-toggle[aria-pressed="true"] .switch-track {
+    background: #008A00;
+}
+
+
+/* Move Switch Circle */
+
+.theme-toggle[aria-pressed="true"] .switch-thumb {
+    transform: translateX(16px);
+}
+
+
+/* Keyboard Accessibility */
+
+.theme-toggle:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 5px;
 }
 
 
@@ -749,6 +861,15 @@ footer {
         gap: 15px;
         padding: 20px;
     }
+
+
+    /* Mobile Light and Dark Mode Switch */
+
+    .theme-toggle {
+        margin-top: 0;
+        align-self: center;
+    }
+
 
     main,
     footer {
